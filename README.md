@@ -29,7 +29,7 @@
   <img src="assets/profile-hud/header-numbers-dark.svg" width="100%" alt="02 In Numbers" />
 </picture>
 
-<img src="assets/profile-hud/numbers.svg" width="100%" alt="184 of 188 promises checked right (reconciliation engine); 43 of 48 causes found, 0 wrong (faultline, dev); 23 of 24 right when deciding alone (Werkbank); 584 of 586 planted errors caught (fuelcycle)" />
+<img src="assets/profile-hud/numbers.svg" width="100%" alt="184 of 188 promises checked right (reconciliation engine); 35 of 48 causes found, 3 wrong (faultline, held-out); 23 of 24 right when deciding alone (Werkbank); 584 of 586 planted errors caught (fuelcycle)" />
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-hud/header-stack-light.svg">
