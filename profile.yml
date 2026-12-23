@@ -66,7 +66,7 @@ projects:
     stage: open source
     url: https://github.com/omkar-k0/faultline
     description: Finds why a dbt pipeline broke and shows the evidence, tested on 192 breakdowns made on purpose.
-    metric: "43 of 48 found, 0 wrong; held-out pending"
+    metric: "35 of 48 found, 3 wrong; held-out"
     tech: [Python, dbt, DuckDB, Ollama]
   - title: Werkbank
     date: "2026.10"
@@ -99,7 +99,7 @@ projects:
 
 numbers:
   - {value: "184/188", label: promises checked right, note: "reconciliation engine", color: accent}
-  - {value: "43/48", label: causes found, 0 wrong, note: "faultline, dev split", color: accent}
+  - {value: "35/48", label: causes found, 3 wrong, note: "faultline, held-out split", color: accent}
   - {value: "23/24", label: right when deciding alone, note: "werkbank, hand-written", color: highlight}
   - {value: "584/586", label: planted errors caught, note: "fuelcycle data checks", color: highlight}
 
