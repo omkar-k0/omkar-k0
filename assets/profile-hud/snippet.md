@@ -49,7 +49,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile-hud/numbers.svg" alt="Key numbers: 184/188 promises checked right, 43/48 causes found, 23/24 right when deciding alone, 584/586 planted errors caught" width="840">
+  <img src="assets/profile-hud/numbers.svg" alt="Key numbers: 184/188 promises checked right, 35/48 causes found, 23/24 right when deciding alone, 584/586 planted errors caught" width="840">
 </p>
 
 <p align="center">
